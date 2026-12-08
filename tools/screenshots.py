@@ -59,6 +59,22 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 # ------------------------------------------------------------------
 
 PROJECTS = {
+    "illit": {
+        "repo": "ILLIT",
+        "prefix": "illit",
+        "base": "https://illit-5qb.pages.dev/",
+        # The envelope intro plays once per visit and closes with Escape
+        "steps": [
+            ("go", ""), ("wait", 4000), ("shot", 8),
+            ("key", "Escape"), ("wait", 2500), ("js", "window.scrollTo(0, 0)"), ("wait", 1500), ("shot", 1),
+            ("js", "document.getElementById('members').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('members').scrollIntoView()"), ("wait", 800), ("shot", 2),
+            ("js", "document.getElementById('pack').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('pack').scrollIntoView()"), ("wait", 800), ("shot", 3),
+            ("js", "document.getElementById('lightstick').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('lightstick').scrollIntoView()"), ("wait", 800), ("shot", 4),
+            ("js", "document.getElementById('albums').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('albums').scrollIntoView()"), ("wait", 800), ("shot", 5),
+            ("js", "document.getElementById('photos').scrollIntoView()"), ("wait", 2500), ("js", "document.getElementById('photos').scrollIntoView()"), ("wait", 800), ("shot", 6),
+            ("go", "yunah"), ("wait", 4000), ("key", "Escape"), ("wait", 1500), ("shot", 7),
+        ],
+    },
     "aero-os": {
         "repo": "fruitiger-aero-v2",
         "prefix": "aero",

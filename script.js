@@ -16,6 +16,38 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "illit",
+    title: "ILLIT Dream Letter",
+    filters: ["web", "game", "current"],
+    period: "2026 — Personal project",
+    subtitle: "A soft, dreamcore fan letter for ILLIT",
+    description:
+      "A white, dreamcore fan site for ILLIT that opens with a winged envelope rising out of the clouds. Magnetic hearts drift towards your cursor, the official lightstick is the mouse pointer, and every member has her own page with a lace photocard holder. You can tear open card packs and collect 55 photocards in a binder, wave the lightstick to set off a fanchant, pull fortunes from a winged capsule machine, follow a timeline of every release, count down to birthdays and collect 15 hidden stamps. Music plays through official Spotify embeds, so no audio is hosted.",
+    summary: {
+      what: "An interactive ILLIT fan site with collectable photocards, a lightstick cursor, mini games and a release timeline.",
+      how: "Plain HTML, CSS and JavaScript with canvas effects, progress saved in the browser, and official Spotify embeds for music.",
+      why: "To make a dreamy, playful home for ILLIT fans that feels like opening a letter.",
+      part: "I designed the site, its look and its toys, and implemented it with Claude as my coding assistant."
+    },
+    note: {
+      text: "Unofficial fan project. ILLIT and their photos, album covers, lightstick and music belong to BELIFT LAB and their respective owners, and this site isn't affiliated with or endorsed by them."
+    },
+    tech: ["JavaScript", "CSS Animation", "Canvas", "Cloudflare Pages"],
+    live: "https://illit-5qb.pages.dev/",
+    source: `${GITHUB}/ILLIT`,
+    images: [
+      "images/illit-1.webp?v=d888ab9",
+      "images/illit-2.webp?v=d888ab9",
+      "images/illit-3.webp?v=d888ab9",
+      "images/illit-4.webp?v=d888ab9",
+      "images/illit-5.webp?v=d888ab9",
+      "images/illit-6.webp?v=d888ab9",
+      "images/illit-7.webp?v=d888ab9",
+      "images/illit-8.webp?v=d888ab9"
+    ]
+  },
+
+  {
     id: "aero-os",
     title: "AERO OS",
     filters: ["web", "game", "current"],
