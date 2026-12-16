@@ -305,10 +305,10 @@ const projects = [
     live: `${PAGES}/Newjeans/`,
     source: `${GITHUB}/Newjeans`,
     images: [
-      "images/newjeans-1.webp?v=28b0a77",
-      "images/newjeans-2.webp?v=28b0a77",
-      "images/newjeans-3.webp?v=28b0a77",
-      "images/newjeans-4.webp?v=28b0a77"
+      "images/newjeans-1.webp?v=63a6b90",
+      "images/newjeans-2.webp?v=63a6b90",
+      "images/newjeans-3.webp?v=63a6b90",
+      "images/newjeans-4.webp?v=63a6b90"
     ]
   },
 
