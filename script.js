@@ -68,14 +68,14 @@ const projects = [
     live: "https://tetris.michaeldedeji.workers.dev/",
     source: `${GITHUB}/Tetris-Revisioned`,
     images: [
-      "images/tetris-1.webp?v=9dcaad6",
-      "images/tetris-2.webp?v=9dcaad6",
-      "images/tetris-3.webp?v=9dcaad6",
-      "images/tetris-4.webp?v=9dcaad6",
-      "images/tetris-5.webp?v=9dcaad6",
-      "images/tetris-6.webp?v=9dcaad6",
-      "images/tetris-7.webp?v=9dcaad6",
-      "images/tetris-8.webp?v=9dcaad6"
+      "images/tetris-1.webp?v=bc2207c",
+      "images/tetris-2.webp?v=bc2207c",
+      "images/tetris-3.webp?v=bc2207c",
+      "images/tetris-4.webp?v=bc2207c",
+      "images/tetris-5.webp?v=bc2207c",
+      "images/tetris-6.webp?v=bc2207c",
+      "images/tetris-7.webp?v=bc2207c",
+      "images/tetris-8.webp?v=bc2207c"
     ]
   },
 
