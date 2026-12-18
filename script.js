@@ -16,6 +16,38 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "pinkpantheress",
+    title: "PinkPantheress Fan Archive",
+    filters: ["web", "game", "current"],
+    period: "2026 — Personal project",
+    subtitle: "A cut-out scrapbook fan archive for PinkPantheress",
+    description:
+      "An interactive fan archive in the world of PinkPantheress's Fancy That and to hell with it eras: tartan, gingham, bows, lace and ransom-note lettering in red, cobalt and cream. A turntable plays her mixtapes, albums and singles through official Spotify embeds, and a flip-through zine, polaroid wall, film strip and scrapbook show the artwork. The Lore page has a boarding-pass timeline, a sample map and a London tour dashboard. There are more than 30 toys across the Play and Make pages, including a sticker studio, memory match, sample quiz, sample lab, photobooth, tartan, cover, poster and ticket makers, a mixtape builder and a small in-page code editor. It has a command palette, sound effects, a night mode and a desktop mode, and installs as an app.",
+    summary: {
+      what: "A scrapbook-style PinkPantheress fan site with a playable turntable, a flip-through zine and over 30 mini toys and makers.",
+      how: "Plain HTML, CSS and JavaScript with canvas makers, CSS animation, a service worker for offline use, and official Spotify embeds for music.",
+      why: "To build a playful, handmade-feeling home for her music that you can explore and make things in.",
+      part: "I designed the site, its look and its toys, and implemented it with Claude as my coding assistant."
+    },
+    note: {
+      text: "Unofficial fan project. PinkPantheress and her music, artwork and photos belong to her, her labels and their respective owners, and this site isn't affiliated with or endorsed by them."
+    },
+    tech: ["JavaScript", "CSS Animation", "Canvas", "Cloudflare Workers"],
+    live: "https://pinkpantheress-fan-site.michaeldedeji.workers.dev/",
+    source: `${GITHUB}/pinkpantheress-fan-site`,
+    images: [
+      "images/pinkpantheress-1.webp?v=707a314",
+      "images/pinkpantheress-2.webp?v=707a314",
+      "images/pinkpantheress-3.webp?v=707a314",
+      "images/pinkpantheress-4.webp?v=707a314",
+      "images/pinkpantheress-5.webp?v=707a314",
+      "images/pinkpantheress-6.webp?v=707a314",
+      "images/pinkpantheress-7.webp?v=707a314",
+      "images/pinkpantheress-8.webp?v=707a314"
+    ]
+  },
+
+  {
     id: "tetris",
     title: "Tetris Revisioned",
     filters: ["game", "current"],

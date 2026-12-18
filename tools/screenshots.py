@@ -93,6 +93,23 @@ PROJECTS = {
             ("go", "yunah"), ("wait", 4000), ("key", "Escape"), ("wait", 1500), ("shot", 7),
         ],
     },
+    "pinkpantheress": {
+        "repo": "pinkpantheress-fan-site",
+        "prefix": "pinkpantheress",
+        "base": "https://pinkpantheress-fan-site.michaeldedeji.workers.dev/",
+        # The opening bow intro is skipped once localStorage pp.intro is "off"
+        "steps": [
+            ("go", ""), ("wait", 1500), ("js", "localStorage.setItem('pp.intro', 'off')"),
+            ("go", ""), ("wait", 4500), ("shot", 1),
+            ("go", ""), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=deck-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=deck-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 2),
+            ("go", "discography.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=zine-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=zine-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 3),
+            ("go", "songs.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=shelf-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=shelf-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 4),
+            ("go", "gallery.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=pol-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=pol-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 5),
+            ("go", "lore.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=tl-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=tl-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 6),
+            ("go", "play.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('#ide'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('#ide'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 7),
+            ("go", "make.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=cover-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=cover-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 8),
+        ],
+    },
     "aero-os": {
         "repo": "fruitiger-aero-v2",
         "prefix": "aero",
