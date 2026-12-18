@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "portfolio-revamp",
+  "name": "mikey0000-developer-portfolio",
   "workers_dev": true,
   "compatibility_date": "2025-11-01",
   "assets": {

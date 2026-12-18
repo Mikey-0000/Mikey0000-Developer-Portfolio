@@ -1159,3 +1159,10 @@ button.button {
   color: var(--text);
   line-height: inherit;
 }
+
+/* Long portfolio name: drop the editor suffix on small screens so the title bar stays on one line */
+@media (max-width: 640px) {
+  .titlebar-suffix {
+    display: none;
+  }
+}
