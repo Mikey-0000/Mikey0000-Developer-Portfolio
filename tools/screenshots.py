@@ -59,6 +59,24 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 # ------------------------------------------------------------------
 
 PROJECTS = {
+    "tetris": {
+        "repo": "Tetris-Revisioned",
+        "prefix": "tetris",
+        "base": "https://tetris.michaeldedeji.workers.dev/",
+        # Uses the game's own hooks (setHelp, setTheme, startMode, tick) and its built-in
+        # placement AI (aiStep), so every board shows a real mid-game stack
+        "steps": [
+            ("go", ""), ("wait", 3000),
+            ("js", "setHelp(false); setTheme('neon'); startMode('marathon', {s1: 7})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 420 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 1),
+            ("js", "setHelp(false); setTheme('notebook'); startMode('sprint', {s1: 11})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 300 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 2),
+            ("js", "setHelp(false); setTheme('chalk'); startMode('puzzle')"), ("wait", 2000), ("shot", 3),
+            ("js", "setHelp(false); setTheme('matrix'); startMode('invisible', {s1: 5})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 300 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 4),
+            ("js", "setHelp(false); setTheme('sunset'); startMode('cpu', {s1: 3})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 420 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 5),
+            ("js", "setHelp(false); setTheme('blueprint'); startMode('cheese', {s1: 9})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 200 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 6),
+            ("js", "setHelp(false); setTheme('aero'); startMode('ultra', {s1: 13})"), ("wait", 800), ("js", "(() => { const bot = {}; for (let i = 0; i < 360 && !g1.over; i++) { aiStep(g1, bot, 1000, 'medium'); tick(STEP_MS); } })()"), ("wait", 1500), ("shot", 8),
+            ("js", "openPanel('stats')"), ("wait", 1500), ("shot", 7),
+        ],
+    },
     "illit": {
         "repo": "ILLIT",
         "prefix": "illit",

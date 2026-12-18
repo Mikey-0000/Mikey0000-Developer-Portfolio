@@ -16,6 +16,38 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "tetris",
+    title: "Tetris Revisioned",
+    filters: ["game", "current"],
+    period: "2026 — Personal project",
+    subtitle: "Tetris developed through my eyes: Modern and Classic in one page",
+    description:
+      "A full browser Tetris with two games in one page, Modern and Classic. It has 19 modes, from Marathon, Sprint and Ultra to Cheese race, Invisible, Flip, Co-op, a Roguelike run, a 12-stage campaign, tournaments, vs Computer and online two-player over WebRTC with spectators. There are puzzle packs with a puzzle maker, a trainer that explains T-spins and better placements, replays you can share as links, a ghost of your best run to race, 29 achievements and 17 themes with their own line-clear effects. It also supports gamepads, touch, rebindable keys, colourblind patterns and five menu languages, and installs as an app that works offline.",
+    summary: {
+      what: "A feature-packed browser Tetris with 19 modes, puzzles, a trainer, replays and online two-player.",
+      how: "Plain JavaScript with a deterministic game engine (so replays and online play stay in sync), WebRTC for online matches, an installable offline app, and an optional Cloudflare Worker for leaderboards.",
+      why: "To rebuild a classic I love in my own way, with the modes and tools I always wanted.",
+      part: "I designed and built it, from the game engine and modes to the themes and online play."
+    },
+    note: {
+      text: "Unofficial fan-made game. Tetris is a trademark of The Tetris Company, and this project isn't affiliated with or endorsed by them."
+    },
+    tech: ["JavaScript", "Game Engine", "WebRTC", "Cloudflare Workers"],
+    live: "https://tetris.michaeldedeji.workers.dev/",
+    source: `${GITHUB}/Tetris-Revisioned`,
+    images: [
+      "images/tetris-1.webp?v=9dcaad6",
+      "images/tetris-2.webp?v=9dcaad6",
+      "images/tetris-3.webp?v=9dcaad6",
+      "images/tetris-4.webp?v=9dcaad6",
+      "images/tetris-5.webp?v=9dcaad6",
+      "images/tetris-6.webp?v=9dcaad6",
+      "images/tetris-7.webp?v=9dcaad6",
+      "images/tetris-8.webp?v=9dcaad6"
+    ]
+  },
+
+  {
     id: "illit",
     title: "ILLIT Dream Letter",
     filters: ["web", "game", "current"],
