@@ -2,7 +2,7 @@
 
 Live: https://mikey0000-developer-portfolio.michaeldedeji.workers.dev and https://mikey-0000.github.io/Mikey0000-Developer-Portfolio/
 
-(Previously called portfolio-revamp. The old addresses forward here.)
+(Previously called portfolio-revamp.)
 
 A revamp of my [developer portfolio](https://github.com/Mikey-0000/Portfolio). The projects section now embeds my recent projects live:
 
