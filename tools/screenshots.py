@@ -58,6 +58,34 @@ HIDE_CANVAS = "(() => { const s = document.createElement('style'); s.textContent
 # Shot numbers set the order in the portfolio gallery (1 = first).
 # ------------------------------------------------------------------
 
+SNAKE_AUTOPILOT = """
+clearInterval(window.__ap);
+window.__ap = setInterval(() => {
+  if (!started || g.over || g.queue.length) return;
+  const D = { UP: [0, -1], DOWN: [0, 1], LEFT: [-1, 0], RIGHT: [1, 0] };
+  const O = { UP: 'DOWN', DOWN: 'UP', LEFT: 'RIGHT', RIGHT: 'LEFT' };
+  const wrap = !!g.mode.wrap, h = g.snake[0], f = g.food || h;
+  const block = new Set(g.snake.slice(0, -1).map(p => p.x + ',' + p.y));
+  (g.rocks || []).forEach(r => block.add(r.x + ',' + r.y));
+  const cell = (x, y) => {
+    if (wrap) return [(x + COLS) % COLS, (y + ROWS) % ROWS];
+    return (x < 0 || y < 0 || x >= COLS || y >= ROWS) ? null : [x, y];
+  };
+  let best = null, bestScore = 1e9;
+  for (const d in D) {
+    if (d === O[g.dir]) continue;
+    const c = cell(h.x + D[d][0], h.y + D[d][1]);
+    if (!c || block.has(c[0] + ',' + c[1])) continue;
+    let free = 0;
+    for (const e in D) { const n = cell(c[0] + D[e][0], c[1] + D[e][1]); if (n && !block.has(n[0] + ',' + n[1])) free++; }
+    const score = Math.abs(c[0] - f.x) + Math.abs(c[1] - f.y) - free * 1.5;
+    if (score < bestScore) { bestScore = score; best = d; }
+  }
+  if (best && best !== g.dir) g.queueTurn(best);
+}, 15);
+"""
+
+
 PROJECTS = {
     "tetris": {
         "repo": "Tetris-Revisioned",
@@ -108,6 +136,28 @@ PROJECTS = {
             ("go", "lore.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=tl-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=tl-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 6),
             ("go", "play.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('#ide'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('#ide'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 7),
             ("go", "make.html"), ("wait", 3500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=cover-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 2500), ("js", "(() => { const s = document.querySelector('[aria-labelledby=cover-h]'); window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' }); })()"), ("wait", 1500), ("shot", 8),
+        ],
+    },
+    "snake": {
+        "repo": "snake-game",
+        "prefix": "snake",
+        "base": "https://mikey-0000.github.io/snake-game/",
+        # Game globals (setTheme, startMode, beginRun, g) plus a small autopilot that
+        # steers towards the apple, so the boards show a real run in progress
+        "steps": [
+            ("go", ""), ("wait", 3000), ("js", "setTheme('candy'); startMode('classic')"), ("wait", 1500), ("shot", 8),
+        ] + [step for theme, mode, secs, n in [
+                ("candy", "zen", 14, 1), ("meadow", "maze", 12, 2), ("starlight", "chaos", 14, 3),
+                ("notebook", "wrap", 12, 4), ("lagoon", "ultra", 12, 5), ("cloud", "sprint", 8, 6),
+            ] for step in [
+                ("js", f"setTheme('{theme}'); startMode('{mode}')"), ("wait", 1200),
+                ("js", SNAKE_AUTOPILOT), ("js", "beginRun('RIGHT')"), ("wait", secs * 1000), ("shot", n),
+            ]] + [
+            # Stop steering and let the snake hit the wall for the shatter / game-over screen
+            ("js", "setTheme('honey'); startMode('classic')"), ("wait", 1200),
+            ("js", SNAKE_AUTOPILOT), ("js", "beginRun('RIGHT')"), ("wait", 10000),
+            ("js", "clearInterval(window.__ap); g.queue = []; g.queueTurn(g.dir === 'LEFT' || g.dir === 'RIGHT' ? 'UP' : 'LEFT')"),
+            ("wait", 6000), ("shot", 7),
         ],
     },
     "aero-os": {

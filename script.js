@@ -16,9 +16,38 @@ const PAGES = "https://mikey-0000.github.io";
 */
 const projects = [
   {
+    id: "snake",
+    title: "Snake",
+    filters: ["game", "current"],
+    period: "2026 — Personal project",
+    subtitle: "Classic Snake with eight modes, eight themes and a last-moments replay",
+    description:
+      "A browser Snake game that grew out of a small pygame script. It has eight modes (Classic, Wrap, Maze, Ultra 2:00, Zen, Daily, Chaos and Sprint 30) and eight hand-skinned themes, each with its own snake, food, board, page styling and sound. Chaos mode adds slow-mo, ghost, magnet and shrink power-ups, poison and trap apples, fleeing food and a golden mouse. Big combos flash and freeze the board, a warning pulses before a crash, the snake shatters block by block when you die, and you can watch your last moments in slow motion. Sound and music are synthesised live, scores go on a local leaderboard, and phones get a touch layout with swipe and on-screen arrows.",
+    summary: {
+      what: "A polished browser Snake with 8 modes, 8 themes, power-ups, a death replay and a leaderboard.",
+      how: "Plain JavaScript split into small files (rules, rendering, sound, input), canvas drawing, the Web Audio API for all sound and music, and 39 tests of the game rules.",
+      why: "To turn a simple pygame script into a game that feels great to play, on desktop and phone.",
+      part: "I designed and built it, starting from my own pygame version, and implemented it with Claude as my coding assistant."
+    },
+    tech: ["JavaScript", "Canvas", "Web Audio", "GitHub Pages"],
+    live: `${PAGES}/snake-game/`,
+    source: `${GITHUB}/snake-game`,
+    images: [
+      "images/snake-1.webp?v=a80026a",
+      "images/snake-2.webp?v=a80026a",
+      "images/snake-3.webp?v=a80026a",
+      "images/snake-4.webp?v=a80026a",
+      "images/snake-5.webp?v=a80026a",
+      "images/snake-6.webp?v=a80026a",
+      "images/snake-7.webp?v=a80026a",
+      "images/snake-8.webp?v=a80026a"
+    ]
+  },
+
+  {
     id: "pinkpantheress",
     title: "PinkPantheress Fan Archive",
-    filters: ["web", "game", "current"],
+    filters: ["web", "game", "current", "fan"],
     period: "2026 — Personal project",
     subtitle: "A cut-out scrapbook fan archive for PinkPantheress",
     description:
@@ -82,7 +111,7 @@ const projects = [
   {
     id: "illit",
     title: "ILLIT Dream Letter",
-    filters: ["web", "game", "current"],
+    filters: ["web", "game", "current", "fan"],
     period: "2026 — Personal project",
     subtitle: "A soft, dreamcore fan letter for ILLIT",
     description:
@@ -175,7 +204,7 @@ const projects = [
   {
     id: "pokedex",
     title: "Pokémon Archive",
-    filters: ["web", "game", "current"],
+    filters: ["web", "game", "current", "fan"],
     period: "2026 — Personal project, revamped from my original fan site",
     subtitle: "Retro, Japanese-inspired Kanto Pokédex",
     description:
@@ -291,7 +320,7 @@ const projects = [
   {
     id: "persona",
     title: "Persona: Beyond the Mask",
-    filters: ["web", "current"],
+    filters: ["web", "current", "fan"],
     period: "2026 — Personal project",
     subtitle: "Interactive fan site across P3, P4 and P5",
     description:
@@ -321,7 +350,7 @@ const projects = [
   {
     id: "zelda",
     title: "Hyrule Encyclopedia",
-    filters: ["web", "game", "current"],
+    filters: ["web", "game", "current", "fan"],
     period: "2026 — Personal project",
     subtitle: "Interactive Zelda encyclopedia",
     description:
@@ -348,7 +377,7 @@ const projects = [
   {
     id: "newjeans",
     title: "NewJeans Chat Archive",
-    filters: ["web", "2025"],
+    filters: ["web", "2025", "fan"],
     period:
       "2025 — City, University of London · Computer Science Foundation Year",
     subtitle: "Interactive music and artist website",
