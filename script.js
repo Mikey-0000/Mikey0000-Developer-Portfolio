@@ -251,14 +251,14 @@ const projects = [
     live: `${PAGES}/source-code/`,
     source: `${GITHUB}/source-code`,
     images: [
-      "images/source-1.webp?v=63dfd2d",
-      "images/source-2.webp?v=63dfd2d",
-      "images/source-3.webp?v=63dfd2d",
-      "images/source-4.webp?v=63dfd2d",
-      "images/source-5.webp?v=63dfd2d",
-      "images/source-6.webp?v=63dfd2d",
-      "images/source-7.webp?v=63dfd2d",
-      "images/source-8.webp?v=63dfd2d"
+      "images/source-1.webp?v=7362624",
+      "images/source-2.webp?v=7362624",
+      "images/source-3.webp?v=7362624",
+      "images/source-4.webp?v=7362624",
+      "images/source-5.webp?v=7362624",
+      "images/source-6.webp?v=7362624",
+      "images/source-7.webp?v=7362624",
+      "images/source-8.webp?v=7362624"
     ]
   },
 
@@ -280,10 +280,10 @@ const projects = [
     live: `${PAGES}/ashen-hollow/`,
     source: `${GITHUB}/ashen-hollow`,
     images: [
-      "images/ashen-1.webp?v=92f65c5",
-      "images/ashen-2.webp?v=92f65c5",
-      "images/ashen-3.webp?v=92f65c5",
-      "images/ashen-4.webp?v=92f65c5"
+      "images/ashen-1.webp?v=108c8af",
+      "images/ashen-2.webp?v=108c8af",
+      "images/ashen-3.webp?v=108c8af",
+      "images/ashen-4.webp?v=108c8af"
     ]
   },
 
